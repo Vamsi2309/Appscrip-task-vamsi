@@ -1,0 +1,92 @@
+.headerContainer {
+  height: 220px;
+  width: 100%;
+}
+.headerLorem {
+  height: 32px;
+  background-color: #000000;
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+}
+.navBar {
+  height: 188px;
+  padding-top: 36px;
+  margin-left: 96px;
+  margin-right: 96px;
+  border-bottom: 1px solid #e5e5e5;
+}
+.navBarMenu {
+  display: flex;
+  gap: 64px;
+  align-items: center;
+  justify-content: center;
+  margin-top: 60px;
+  margin-bottom: 24px;
+}
+.menuItem {
+  font-weight: 700;
+  font-size: 19px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+.loremMobContainer {
+  height: 24px;
+  text-align: center;
+  background-color: #000000;
+  align-content: center;
+}
+.logoContainer {
+  display: flex;
+  justify-content: space-between;
+}
+.headerLogoDesk {
+  font-weight: 800;
+  font-size: 36px;
+  letter-spacing: 1px;
+  margin-left: 10rem;
+}
+.headerImg {
+  display: flex;
+  gap: 24px;
+  align-items: center;
+}
+.headerMobContainer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 55px;
+  padding: 0 16px;
+  border-bottom: 1px solid #f1f1f1;
+}
+.headerMobLogo {
+  font-weight: 800;
+  font-size: 20px;
+  letter-spacing: 1px;
+  margin-left: 20px;
+}
+.headerLogo {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+.mobBottomContainer {
+  height: 40px;
+  width: 90%;
+  margin: 0 auto;
+  text-transform: uppercase;
+  gap: 17px;
+  display: flex;
+  align-items: center;
+}
+.homeBtn {
+  color: #BFC8CD;
+  font-weight: 500;
+  font-size: 12px;
+  letter-spacing: 1px;
+}
+.shopBtn {
+  font-weight: 700;
+  font-size: 12px;
+  letter-spacing: 1px;
+}

@@ -1,0 +1,48 @@
+.container {
+  width: 90%;
+  border-bottom: 1px solid #e5e5e5;
+  margin: 0 auto;
+}
+@media (max-width: 750px) {
+  .container {
+    height: 137px;
+     width: 100%;
+  }
+}
+.descriptionContainer {
+  height: 168px;
+  width: 721px;
+  margin: 72px auto;
+}
+
+@media (max-width: 750px) {
+  .descriptionContainer {
+    height: 111px;
+    width: 100%;
+    margin: 0px;
+  }
+}
+
+.title {
+  font-size: 45px;
+  font-weight: 400;
+  letter-spacing: 1px;
+}
+@media (max-width: 750px) {
+  .title {
+    font-size: 22px;
+    text-align: center;
+  }
+}
+.description {
+  font-size: 22px;
+  line-height: 40px;
+  margin-top: 16px;
+}
+@media (max-width: 750px) {
+  .description {
+    font-size: 16px;
+    line-height: 22px;
+    text-align: center;
+  }
+}
