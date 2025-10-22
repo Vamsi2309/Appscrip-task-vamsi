@@ -35,7 +35,7 @@ export default function Home({ productsData }) {
     name: "Metta Mouse – Shop Fashion, Electronics & More Online",
     description:
       "Discover the latest men's and women's fashion, jewelry, and electronic devices at unbeatable prices on Metta Mouse.",
-    url: `https://appscrip-task-vamsi.netlify.app/`,
+    url: 'https://appscrip-task-vamsi.netlify.app',
     mainEntity: {
       "@type": "ItemList",
       name: "Featured Products",
